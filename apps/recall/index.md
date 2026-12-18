@@ -5,7 +5,7 @@ permalink: /apps/recall/
 app: ReCall
 app_slug: recall
 doc: overview
-summary: ReCall 1.1.1 places and answers calls and summarizes your call history on your phone.
+summary: ReCall 1.1.2 places and answers calls and summarizes your call history on your phone.
 meta_extra:
   - label: Requires
     value: Android 10 or later, on a phone that can make calls
@@ -14,13 +14,13 @@ meta_extra:
   - label: Account
     value: None needed
   - label: Internet
-    value: No internet access in 1.1.1
+    value: No internet access in 1.1.2
 ---
 
 Make ReCall your default phone app and it places and answers your
 calls, including on the lock screen, shows every call in Recents as
 soon as it ends, and keeps your contacts and favorites close. It also
-shows summaries of your own calls, worked out on your phone. ReCall 1.1.1
+shows summaries of your own calls, worked out on your phone. ReCall 1.1.2
 uses Android and your carrier for calls and requires no internet access.
 
 ---
@@ -41,13 +41,13 @@ uses Android and your carrier for calls and requires no internet access.
 
 Alongside the phone, ReCall turns your own call history into summaries, all worked out on your phone:
 
-- **Overview** — your totals at a glance: calls, talk time, average call length, your mix of incoming, outgoing, missed and rejected calls, the hours you call most and your top contacts, plus a weekly recap you can share as an image.
+- **Overview** — your totals at a glance: calls, talk time, average call length, your mix of incoming, outgoing, missed and rejected calls, the hours you call most and your top contacts, plus a weekly summary on your phone.
 - **Insights** — records such as your longest call and busiest day, call streaks, this week compared with last, your weekly rhythm, and automatic highlights.
 - **Timeline** — search by name or number, call volume over time, your busiest days, how long your calls usually last, and a day-by-hour heatmap.
 - **Top people** — in the Contacts tab, the people you call, ranked by number of calls, talk time or most recent call.
 - **Call details** — for any number: its calls, talk time, a 30-day trend and a private note.
 
-The weekly recap image holds only your own totals and, if you set one, your own profile name and photo. It never shows a contact's name, number or photo. ReCall shows only this phone's calls; it is not a tool for monitoring anyone.
+ReCall 1.1.2 keeps weekly summaries on your phone. For information on images shared with an older version, read the [version 1.1.1 policy](privacy-1-1-1/).
 
 ## Becoming your phone app
 
@@ -57,7 +57,7 @@ You can switch back at any time in your phone's settings (**Settings → Apps �
 
 **Requirements:** Android 10 or later, on a phone that can make calls.
 
-**Privacy.** ReCall 1.1.1 has no ads, analytics or tracking. The [privacy policy](privacy/) explains what stays on your phone and what you can share.
+**Privacy.** ReCall 1.1.2 has no ads, analytics or tracking. The [privacy policy](privacy/) explains what stays on your phone and what you can share.
 
 ## Permissions
 
@@ -71,6 +71,6 @@ Android grants the call log, contacts, phone and notification permissions when y
 - **Phone-call service** (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_PHONE_CALL`) — to keep the call notification and controls while a call is ringing, active or on hold.
 - **Keep awake** (`WAKE_LOCK`) — to turn the screen off while you hold the phone to your ear.
 
-ReCall 1.1.1 does not request internet access. It also does not ask for access to your microphone, camera, location, SMS or nearby devices, or for permission to draw over other apps or change your contacts. Call audio, including Bluetooth, is switched through Android's calling service, and blocking uses Android's own blocked-numbers list, which the default phone app may edit; neither needs another permission.
+ReCall 1.1.2 does not request internet access. It also does not ask for access to your microphone, camera, location, SMS or nearby devices, or for permission to draw over other apps or change your contacts. Call audio, including Bluetooth, is switched through Android's calling service, and blocking uses Android's own blocked-numbers list, which the default phone app may edit; neither needs another permission.
 
 **Other versions.** Some versions from 1.2.0 onward offer optional online lookups. See the [Caller names privacy policy](privacy-caller-names/) if your version includes that feature.

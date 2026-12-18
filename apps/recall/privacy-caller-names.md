@@ -539,7 +539,7 @@ review it.
 
 ## Earlier versions
 
-For ReCall 1.1.1, see the [1.1.1 policy](../privacy/). Caller names is described here for version 1.2.0 and later. Versions before 1.1.0 were a call-statistics app, not
+For ReCall 1.1.1, see the [1.1.1 policy](../privacy-1-1-1/). Caller names is described here for version 1.2.0 and later. Versions before 1.1.0 were a call-statistics app, not
 a phone app: with your permission they read your call log and
 contacts and showed statistics about your calls. They worked the
 same way on privacy, entirely on your phone, with no internet

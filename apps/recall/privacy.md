@@ -5,14 +5,14 @@ permalink: /apps/recall/privacy/
 app: ReCall
 app_slug: recall
 doc: privacy
-summary: ReCall 1.1.1 places and answers calls. It keeps your call history and contacts on your phone and has no internet access.
+summary: ReCall 1.1.2 places and answers calls. It keeps your call history and contacts on your phone and has no internet access.
 effective: 2026-07-16
 updated: 2026-12-19
-applies_to: ReCall 1.1.1 for Android
+applies_to: ReCall 1.1.2 for Android
 package: io.github.omniverse_lab.recall
 publisher: Omniverse Labs
 contact: visualtales8@gmail.com
-facts_scope: ReCall 1.1.1 for Android
+facts_scope: ReCall 1.1.2 for Android
 facts:
   - label: Call log and contacts
     value: On your phone
@@ -21,14 +21,14 @@ facts:
     value: None
     note: No account, ads, tracking or automatic uploads. Android and your carrier connect calls.
   - label: Weekly recap
-    value: You decide
-    note: Review your profile name and photo before sharing the image with another app.
+    value: On your phone
+    note: View your call totals in ReCall. This version has no option to send your recap to another app.
   - label: Deletion
     value: Settings → Data & privacy
     note: Reset ReCall to keep the system call log. Clearing call history erases the log for every phone app.
 revisions:
   - date: 2026-12-19
-    summary: Clarified permissions, lock screen visibility, recap previews, cleanup timing and deletion choices for the offline 1.1.1 dialer. Kept the separate Caller names notice available.
+    summary: Removed external recap sharing in 1.1.2. The 1.1.1 notice explains how that earlier version handled shared images.
   - date: 2026-11-26
     summary: Added disclosures for versions with optional Caller names.
   - date: 2026-10-07
@@ -37,7 +37,7 @@ revisions:
     summary: First published for the original call statistics app.
 ---
 
-**Check your version.** This page covers ReCall 1.1.1. For the version with
+**Check your version.** This page covers ReCall 1.1.2. See the [version 1.1.1 policy](../privacy-1-1-1/) for earlier recap sharing. For the version with
 optional online lookups, see the [Caller names privacy policy](../privacy-caller-names/).
 For version 1.0, see [earlier versions](../privacy-caller-names/#earlier-versions).
 
@@ -108,14 +108,9 @@ Paste reads the clipboard when you tap it. Message opens your messaging app
 with a number. Saving or editing a contact sends the number or contact
 reference to your contacts app. Those apps and Android control their own copies.
 
-**Weekly recap.** Tapping Share prepares an image with your score, its change,
-call totals, talk time and any profile name and photo you added. It excludes
-contacts' names, numbers and photos. Android can preview the image. The app
-you choose gets temporary read access and may keep its own copy.
-
-Canceling the share sheet can leave the image in ReCall's cache. ReCall
-removes the previous image when it prepares a new one and clears this cache
-with its local call data. Deleting a local file cannot remove a recipient's copy.
+**Call summaries.** ReCall calculates your weekly activity on this phone.
+Version 1.1.2 has no action for sharing call summaries or recap images.
+A copy you sent from an older version may remain with its recipient.
 
 **Support.** If you email us, we receive your address and anything you choose
 to send. We use it to respond to your request. Please leave out phone numbers
@@ -132,7 +127,7 @@ and preferences stay until you reset them or remove the app.
 Open **Settings → Data & privacy** in ReCall to choose what to remove.
 
 **Delete all ReCall data** removes local call and contact copies, notes,
-labels, favorites, the activity journal and cached recap. It resets your
+labels, favorites, the activity journal and old cached images. It resets your
 settings and profile. Android's call log, contacts and blocked list stay
 intact. If access continues, ReCall reads your calls and contacts again.
 
@@ -163,7 +158,7 @@ you may also request a copy, correction or deletion of correspondence. You can
 contact your local data protection authority about a privacy concern.
 
 If your version offers Caller names, see [your rights for that service](../privacy-caller-names/#your-choices-and-rights)
-and [how to delete a listing](../delete/). ReCall 1.1.1 has no such service.
+and [how to delete a listing](../delete/). ReCall 1.1.2 has no such service.
 
 ## This website
 

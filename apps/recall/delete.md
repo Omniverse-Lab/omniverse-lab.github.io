@@ -16,7 +16,7 @@ meta_extra:
 contact: visualtales8@gmail.com
 ---
 
-**Using ReCall 1.1.1?** This version has no online account or Caller names
+**Using ReCall 1.1.2?** This version has no online account or Caller names
 listing. To clear its local data, open **Settings → Data & privacy → Delete
 all ReCall data**. See [what this removes](../privacy/#retention-and-deletion).
 

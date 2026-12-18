@@ -5,7 +5,7 @@ permalink: /apps/recall/terms/
 app: ReCall
 app_slug: recall
 doc: terms
-summary: These terms cover ReCall. References to Caller names apply only to versions offering that service. ReCall 1.1.1 has no internet access or Caller names feature.
+summary: These terms cover ReCall. References to Caller names apply only to versions offering that service. ReCall 1.1.2 has no internet access or Caller names feature. Weekly recap sharing applies only to earlier versions that offered it.
 effective: 2026-07-16
 updated: 2026-11-26
 applies_to: ReCall for Android

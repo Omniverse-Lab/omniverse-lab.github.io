@@ -5,7 +5,7 @@ permalink: /apps/recall/support/
 app: ReCall
 app_slug: recall
 doc: support
-summary: ReCall 1.1.1 has no internet access. The Caller names instructions below apply only to other versions that offer online lookups.
+summary: ReCall 1.1.2 has no internet access. The Caller names instructions below apply only to other versions that offer online lookups.
 contact: visualtales8@gmail.com
 search_hint: missed calls
 meta_extra:
@@ -83,7 +83,7 @@ apps screen for you.
 
 When ReCall detects the switch, it stops reading your calls and starts
 deleting its local copies of calls and contacts, notes, labels, favorites,
-activity journal and cached recap. If closed, it checks on its next start.
+activity journal and any older cached recap. If closed, it checks on its next start.
 Restoring access between checks can interrupt cleanup. See
 [retention and deletion](../privacy/#retention-and-deletion).
 
@@ -95,7 +95,7 @@ cleared, but your listing stays until you turn Caller names off.
 
 In ReCall, **Settings → Data & privacy → Delete all ReCall data**
 deletes ReCall's notes, favorites and activity, its copy of
-your calls, its cached photos and recap images, and resets its
+your calls, its cached photos and any earlier recap images, and resets its
 settings and profile. Android keeps your call log and contacts. If
 access continues, ReCall reads them again.
 
@@ -176,9 +176,9 @@ Android's setting so you can turn them back on.
 
 ### Is my call data uploaded anywhere?
 
-ReCall 1.1.1 has no internet access. It keeps your call history
+ReCall 1.1.2 has no internet access. It keeps your call history
 and contacts on your phone. The [privacy policy](../privacy/#sharing-and-other-apps)
-explains what you can share with other apps, including your weekly recap.
+explains which actions open other apps. In 1.1.2, weekly summaries stay on your phone. For earlier recap sharing, see the [version 1.1.1 policy](../privacy-1-1-1/).
 
 If your version offers optional online lookups, see the
 [Caller names privacy policy](../privacy-caller-names/).
@@ -203,7 +203,7 @@ others will see. Nothing is sent before you tap **Send code**.
 
 ### Why don't I see a name for a caller?
 
-In ReCall 1.1.1, names come from your contacts and caller information
+In ReCall 1.1.2, names come from your contacts and caller information
 provided by Android. In versions with Caller names, ReCall shows an
 online suggestion only for a number you have not saved as
 a contact, and only if its owner listed it. You must have listed
@@ -257,7 +257,7 @@ stays on your phone.
 
 ### How do I ask what data you hold about me?
 
-ReCall 1.1.1 keeps call data on your phone. If you email us for
+ReCall 1.1.2 keeps call data on your phone. If you email us for
 support, you can ask about that correspondence. See
 [your privacy choices](../privacy/#your-choices-and-rights).
 
@@ -271,7 +271,7 @@ rights where you live.
 
 ## Privacy and terms
 
-- [Privacy policy for ReCall 1.1.1](../privacy/)
+- [Privacy policy for ReCall 1.1.2](../privacy/)
 - [Privacy policy for versions with Caller names](../privacy-caller-names/)
 - [Terms of use](../terms/)
 
