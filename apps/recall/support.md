@@ -5,9 +5,9 @@ permalink: /apps/recall/support/
 app: ReCall
 app_slug: recall
 doc: support
-summary: Answers to common questions about ReCall and Caller names, and how to reach a person when they are not enough.
+summary: ReCall 1.1.1 has no internet access. The Caller names instructions below apply only to other versions that offer online lookups.
 contact: visualtales8@gmail.com
-search_hint: caller names
+search_hint: missed calls
 meta_extra:
   - label: Reply time
     value: Within two business days
@@ -22,7 +22,7 @@ channels:
     how: "**Settings → Caller names → Turn off and delete** in ReCall, or [ask without the app](../delete/)"
     when: At once in the app, or within 30 days by email
   - need: A privacy request (access, correction, deletion)
-    how: Email us with the phone number you listed
+    how: Email us with your app version. Include a listed phone number only for a Caller names request
     when: Within 30 days
   - need: A security problem
     how: Email us privately instead of posting it publicly
@@ -81,31 +81,27 @@ apps screen for you.
 
 ### What is deleted when I switch back?
 
-ReCall stops reading your calls and deletes everything it stored
-from them: its copy of your call log and contacts, your notes,
-labels and favorites, its activity journal, any weekly recap image
-and the names Caller names looked up. If ReCall isn't running when
-you switch, it deletes them the next time it starts. Your Caller
-names listing stays until you turn Caller names off.
+When ReCall detects the switch, it stops reading your calls and starts
+deleting its local copies of calls and contacts, notes, labels, favorites,
+activity journal and cached recap. If closed, it checks on its next start.
+Restoring access between checks can interrupt cleanup. See
+[retention and deletion](../privacy/#retention-and-deletion).
 
-Your call log and contacts belong to Android and stay where they
-are, so your other phone app shows them. ReCall keeps its
-settings and profile. If you make ReCall your phone app again,
-it reads your call log again, but your old notes and favorites
-don't come back.
+Android keeps your call log and contacts. ReCall keeps your settings and
+profile. In versions with Caller names, the local lookup results are
+cleared, but your listing stays until you turn Caller names off.
 
 ### How do I delete ReCall's data?
 
 In ReCall, **Settings → Data & privacy → Delete all ReCall data**
 deletes ReCall's notes, favorites and activity, its copy of
 your calls, its cached photos and recap images, and resets its
-settings and profile. It also turns Caller names off, deleting your
-listing and your account. Your phone's call log and contacts stay.
-While ReCall is still your phone app, it then reads your call log
-again to show your recents. Uninstalling ReCall deletes everything
-it keeps on your phone, but not a Caller names listing: turn Caller
-names off first, or see
-[Delete your Caller names data](../delete/).
+settings and profile. Android keeps your call log and contacts. If
+access continues, ReCall reads them again.
+
+In versions with Caller names, **Delete all ReCall data** also turns
+that service off and deletes your listing and account. Uninstalling
+alone leaves a listing in place. See [Delete your Caller names data](../delete/).
 
 ### How do I delete calls from my call history?
 
@@ -180,20 +176,17 @@ Android's setting so you can turn them back on.
 
 ### Is my call data uploaded anywhere?
 
-No. ReCall never uploads your call log, your call history or your
-contacts, and everything it stores stays on your phone. ReCall
-connects to the internet only for **Caller names**, which is off
-until you turn it on (see below). Something else leaves ReCall
-only when you choose: a single number you copy, message, call back
-or save to your contacts, or your weekly recap image when you tap
-**Share weekly recap**. The recap holds only your own totals and,
-if you set one, your own profile name and photo, never a contact's
-name, number or photo. ReCall has no export. See the
-[Privacy Policy](../privacy/) for the full story.
+ReCall 1.1.1 has no internet access. It keeps your call history
+and contacts on your phone. The [privacy policy](../privacy/#sharing-and-other-apps)
+explains what you can share with other apps, including your weekly recap.
+
+If your version offers optional online lookups, see the
+[Caller names privacy policy](../privacy-caller-names/).
 
 ### What is Caller names?
 
-An optional feature, off until you turn it on. You list your own
+Caller names is available only in versions that offer online lookups,
+starting with 1.2.0. It stays off until you turn it on. You list your own
 phone number with a name you choose, and when someone who is not
 in your contacts calls you, ReCall can show the name that person
 listed for their own number, labelled "Suggested name · set by its
@@ -202,7 +195,7 @@ and call history are never uploaded.
 
 ### How do I turn Caller names on?
 
-**Settings** (the gear) **→ Caller names**. ReCall explains what it
+In versions with this feature, go to **Settings → Caller names**. ReCall explains what it
 sends, then asks you to tick "I agree to the Caller names terms
 and the privacy policy" and "I am 18 or older". You enter your
 number, type the code ReCall's SMS brings, and choose the name
@@ -210,7 +203,9 @@ others will see. Nothing is sent before you tap **Send code**.
 
 ### Why don't I see a name for a caller?
 
-ReCall shows a suggestion only for a number you have not saved as
+In ReCall 1.1.1, names come from your contacts and caller information
+provided by Android. In versions with Caller names, ReCall shows an
+online suggestion only for a number you have not saved as
 a contact, and only if its owner listed it. You must have listed
 yourself, ReCall must be your default phone app, and your phone
 must be online. ReCall looks up at most 300 numbers a day; past
@@ -218,7 +213,7 @@ that, suggestions stop until the next day.
 
 ### How do I report a wrong or offensive name?
 
-Long-press the call in **Recents** and tap **Report name**, open
+For a Caller names listing, long-press the call in **Recents** and tap **Report name**, open
 its call details and tap **Report name**, or tap **Report name**
 on the call's ended screen. Reports from three different people
 hide the name until we review it.
@@ -262,18 +257,22 @@ stays on your phone.
 
 ### How do I ask what data you hold about me?
 
-Without Caller names, we hold nothing: ReCall keeps everything on
-your phone. With Caller names on, we hold your listing, your
+ReCall 1.1.1 keeps call data on your phone. If you email us for
+support, you can ask about that correspondence. See
+[your privacy choices](../privacy/#your-choices-and-rights).
+
+If you enabled Caller names in a version with that service, we hold your listing, your
 account, any reports you made and your daily lookup count. Email
 [visualtales8@gmail.com](mailto:visualtales8@gmail.com) with the
 number you listed to see, correct or delete it. We confirm the
 number is yours before we act, and reply within 30 days. The
-[Privacy Policy](../privacy/#your-choices-and-rights) lists your
+[Caller names privacy policy](../privacy-caller-names/#your-choices-and-rights) lists your
 rights where you live.
 
 ## Privacy and terms
 
-- [Privacy policy](../privacy/)
+- [Privacy policy for ReCall 1.1.1](../privacy/)
+- [Privacy policy for versions with Caller names](../privacy-caller-names/)
 - [Terms of use](../terms/)
 
 ## Reporting a security issue

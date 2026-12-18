@@ -5,7 +5,7 @@ permalink: /apps/recall/terms/
 app: ReCall
 app_slug: recall
 doc: terms
-summary: The agreement for using ReCall. The licence, how the phone app and its call summaries work, the Caller names terms, and what we are responsible for.
+summary: These terms cover ReCall. References to Caller names apply only to versions offering that service. ReCall 1.1.1 has no internet access or Caller names feature.
 effective: 2026-07-16
 updated: 2026-11-26
 applies_to: ReCall for Android
@@ -147,7 +147,7 @@ again when you tap **Publish** or **Save name**.
   the SMS that carries your code.
 - **Stopping.** Turn Caller names off at any time in **Settings →
   Caller names → Turn off and delete**; it deletes your listing and
-  your account. The [Privacy Policy](../privacy/) says what Caller
+  your account. The [Privacy Policy](../privacy-caller-names/) says what Caller
   names sends and keeps.
 
 ---
@@ -199,7 +199,7 @@ Your use of ReCall is also governed by our
 [Privacy Policy](../privacy/). Without Caller names, ReCall sends
 nothing to us and there is no server-side account or profile tied
 to you. With Caller names on, we hold your listing and account as
-the Privacy Policy describes, until you turn it off.
+the [Privacy Policy](../privacy-caller-names/) describes, until you turn it off.
 
 ---
 

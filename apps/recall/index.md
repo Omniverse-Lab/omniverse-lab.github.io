@@ -5,7 +5,7 @@ permalink: /apps/recall/
 app: ReCall
 app_slug: recall
 doc: overview
-summary: A private phone app for your calls and contacts, with summaries of your own calls worked out on your phone.
+summary: ReCall 1.1.1 places and answers calls and summarizes your call history on your phone.
 meta_extra:
   - label: Requires
     value: Android 10 or later, on a phone that can make calls
@@ -14,14 +14,14 @@ meta_extra:
   - label: Account
     value: None needed
   - label: Internet
-    value: Only for Caller names, when you turn it on
+    value: No internet access in 1.1.1
 ---
 
 Make ReCall your default phone app and it places and answers your
 calls, including on the lock screen, shows every call in Recents as
 soon as it ends, and keeps your contacts and favorites close. It also
-shows summaries of your own calls, worked out on your phone. Its only
-internet use is Caller names, which is off until you turn it on.
+shows summaries of your own calls, worked out on your phone. ReCall 1.1.1
+uses Android and your carrier for calls and requires no internet access.
 
 ---
 
@@ -36,7 +36,6 @@ internet use is Caller names, which is off until you turn it on.
 - **Missed calls** — ReCall's own missed-call notifications, with **Call back** and **Message**.
 - **Blocking** — block or unblock a number from Recents or from its call details. ReCall uses Android's own blocked-numbers list.
 - **Deleting history** — delete a row in Recents, every call with one number, or your whole call history.
-- **Caller names** — optional and off by default: list your own number with a name you choose, and see the names other ReCall users listed for their own numbers when they call. Your contacts and call history never leave your phone.
 
 ## Summaries of your own calls
 
@@ -54,15 +53,15 @@ The weekly recap image holds only your own totals and, if you set one, your own 
 
 ReCall works only as your default phone app. The first time you open it, ReCall explains what that means; tap **Set as default phone app** and choose ReCall in Android's own dialog. Android then gives ReCall access to your call log, contacts and phone. ReCall never asks for any of them before that, and it shows no calls until it is your phone app.
 
-You can switch back at any time in your phone's settings (**Settings → Apps → Default apps → Phone app** on most phones). When you do, ReCall stops reading your calls and deletes everything it stored from them, including your notes and favorites. Your call log and contacts stay in Android, where your other phone app can use them.
+You can switch back at any time in your phone's settings (**Settings → Apps → Default apps → Phone app** on most phones). When ReCall detects the switch, it stops reading your calls and starts deleting its local call data, including notes and favorites. Your call log and contacts stay in Android, where your other phone app can use them.
 
 **Requirements:** Android 10 or later, on a phone that can make calls.
 
-**Internet only for Caller names:** until you turn Caller names on, ReCall does not connect to the internet. No ads, no analytics, no tracking. Your call log and contacts never leave your phone; the [privacy policy](privacy/) says exactly what Caller names sends.
+**Privacy.** ReCall 1.1.1 has no ads, analytics or tracking. The [privacy policy](privacy/) explains what stays on your phone and what you can share.
 
 ## Permissions
 
-Android grants the call log, contacts, phone and notification permissions when you make ReCall your default phone app. It allows full-screen calls for calling apps unless you turn them off. The last three below are granted when you install ReCall.
+Android grants the call log, contacts, phone and notification permissions when you make ReCall your default phone app. It allows full-screen calls for calling apps unless you turn them off. The last two below are granted when you install ReCall.
 
 - **Call log** (`READ_CALL_LOG`, `WRITE_CALL_LOG`) — to show Recents, call details, missed calls and the summaries of your own calls; to mark missed calls as seen; and to delete calls when you ask.
 - **Contacts** (`READ_CONTACTS`) — to show callers' names and photos, your contacts list and search, and your favorites. ReCall never changes your contacts.
@@ -71,6 +70,7 @@ Android grants the call log, contacts, phone and notification permissions when y
 - **Full-screen calls** (`USE_FULL_SCREEN_INTENT`) — to show an incoming call over the lock screen. If you turn this off, incoming calls show as a notification.
 - **Phone-call service** (`FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_PHONE_CALL`) — to keep the call notification and controls while a call is ringing, active or on hold.
 - **Keep awake** (`WAKE_LOCK`) — to turn the screen off while you hold the phone to your ear.
-- **Internet** (`INTERNET`) — only for Caller names, after you turn it on.
 
-ReCall asks for internet access only for Caller names, and never for your microphone, camera or location, SMS, nearby devices, drawing over other apps, or permission to change your contacts. Call audio, including Bluetooth, is switched through Android's calling service, and blocking uses Android's own blocked-numbers list, which the default phone app may edit; neither needs another permission.
+ReCall 1.1.1 does not request internet access. It also does not ask for access to your microphone, camera, location, SMS or nearby devices, or for permission to draw over other apps or change your contacts. Call audio, including Bluetooth, is switched through Android's calling service, and blocking uses Android's own blocked-numbers list, which the default phone app may edit; neither needs another permission.
+
+**Other versions.** Some versions from 1.2.0 onward offer optional online lookups. See the [Caller names privacy policy](privacy-caller-names/) if your version includes that feature.
