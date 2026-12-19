@@ -6,7 +6,7 @@ permalink: /apps/tallytalk/privacy/
 app: TallyTalk
 app_slug: tallytalk
 doc: privacy
-summary: TallyTalk keeps your ledger and notes on your phone. Quick recordings are transcribed on the device. If you choose Online dictation in an editor, Android’s speech provider may process your voice on its servers.
+summary: TallyTalk keeps your ledger and notes on your phone. Quick recordings are transcribed on the device. An editor can use Android’s online speech service only when you allow it for that dictation.
 effective: 2026-12-19
 updated: 2026-12-19
 applies_to: TallyTalk for Android
@@ -19,7 +19,7 @@ facts:
     note: No account is required. Omniverse Labs does not receive a copy of your ledger.
   - label: Voice input
     value: Quick recordings stay local
-    note: Online dictation in an expense or note editor is optional and uses your Android speech provider.
+    note: In an editor, you can choose Allow online once or Use on device each time online dictation is available.
   - label: Ads and tracking
     value: None
     note: TallyTalk has no advertising or analytics SDKs.
@@ -47,6 +47,8 @@ retention:
     duration: Until removed, replaced or cleared with app storage
 revisions:
   - date: 2026-12-19
+    summary: Clarified one-time online dictation choices, widget recording and how Insights uses your ledger.
+  - date: 2026-12-19
     summary: First policy for TallyTalk on Android.
 ---
 
@@ -58,15 +60,24 @@ Omniverse Labs provides TallyTalk for Android. This policy covers the app, inclu
 
 TallyTalk uses a private database for your financial entries, notes, profile text and settings. Entries may include dates, amounts, currencies, categories, recurrence details, original wording, transcripts and generated summaries. The app stores audio as separate files. It does not upload this database to Omniverse Labs. On-device models can process entries to identify expenses, organize notes and produce summaries. Review the results for accuracy.
 
+In the Google Play version, Insights uses calculations on your phone to answer questions about your ledger in your selected currency. It does not send your questions or financial entries to an online chatbot.
+
 {% include site/table.html rows=page.retention cols="item:Information|purpose:How TallyTalk uses it|duration:How long it stays" caption="Information on your device" %}
 
 ## When you use your voice
 
 TallyTalk asks for microphone access when you use a recording feature. You can revoke it in Android’s app permissions and keep using text entry.
 
-**The center microphone** starts a quick recording. After stopping, you can listen, discard or submit it. Submit sends the recording to the on-device processor. If processing needs to wait, you can review the queue in **Profile → Pending recordings**. Discarding a draft removes the working recording. The app also clears abandoned temporary drafts when it next starts.
+**The center microphone** starts a quick recording. Tap **Stop** to review it. Choose **Listen** to play it back, **Discard** to remove the draft or **Submit** to queue it for processing on your phone. The app clears abandoned temporary drafts when it next starts.
 
-**Dictation inside an expense or note editor** follows **Profile → Voice engine**. Auto and Offline use on-device recognition. If you choose Online and dictate, Android’s speech provider may receive your audio and language settings for transcription. Its own privacy policy and retention rules apply. Switch back to Auto or Offline to stop using that service for future dictation. Quick recordings and translation still run on the device.
+**The Quick record widget** queues the recording for on-device transcription as soon as you tap **Stop**. Leaving the recording window before tapping **Stop** cancels the recording. Submitted audio can finish processing in the background. You can check the queue for either recording method in **Profile → Pending recordings**.
+
+**Dictation in an expense or note editor** uses on-device recognition in Auto and Offline modes. Choosing Online in **Profile → Voice engine** lets TallyTalk offer online dictation when available. The setting alone does not authorize audio transfer. Each time the app asks **Use online dictation?**, you can choose either option.
+
+- **Allow online once** lets Android’s speech provider process this dictation. The provider may receive your language setting and audio, including any personal or financial details you say, on its servers for transcription. Its own privacy policy and retention rules apply.
+- **Use on device** keeps this dictation on your phone. Closing the prompt cancels dictation.
+
+Your choice applies to that session only. Quick recordings and translation always run on your phone.
 
 ## Downloads, sharing and support
 

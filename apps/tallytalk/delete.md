@@ -14,7 +14,9 @@ updated: 2026-12-19
 ## Remove selected information
 
 - **Expenses and notes** — Open the item you want to remove and choose its delete action. Check any confirmation before proceeding.
-- **Recordings** — Choose **Discard** during review. For queued audio, go to **Profile → Pending recordings**. A submitted recording can remain while another saved entry still uses it.
+- **In-app recordings** — Tap **Stop** after recording with the center microphone, then choose **Discard** during review.
+- **Quick record widget** — Close the recording window before tapping **Stop** to discard the recording. **Stop** immediately submits it for on-device transcription.
+- **Submitted recordings** — For queued audio, go to **Profile → Pending recordings**. A saved recording can remain while another entry still uses it.
 - **Profile** — Open **Profile** to edit or remove personal details and your saved photo. Removing the app’s copy leaves your original image in your photo library.
 
 ## Clear all local data

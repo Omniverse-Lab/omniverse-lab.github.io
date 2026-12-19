@@ -16,11 +16,15 @@ meta_extra:
 
 ## Capture an expense
 
-Tap the center microphone and say “Lunch yesterday, twelve dollars.” Stop to listen back. Choose **Submit** to process the recording on your device, or **Discard** to remove it. You can also add entries by typing.
+Tap the center microphone and say “Lunch yesterday, twelve dollars.” Tap **Stop**, then **Listen** to check the recording. Choose **Submit** to process it on your phone or **Discard** to remove it. You can also type an entry.
+
+The **Quick record** home screen widget skips the review step. Tapping **Stop** immediately queues the recording for transcription on your phone.
 
 ## See where your money goes
 
 Switch between **Spending**, **Cash flow** and **Budget**. Tap the chart to inspect a day. Use **Expenses** to filter by week, the last 30 days, month or year. The dashboard uses the currency you select in Profile. Entries in other currencies stay visible in the list without being converted.
+
+In the Google Play version, **Insights** answers questions about your ledger with calculations in your selected currency. You can check your spending by category or see your income for the month.
 
 ## Keep notes alongside expenses
 
