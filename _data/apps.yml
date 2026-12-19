@@ -54,3 +54,27 @@ list:
       - slug: delete
         label: Delete data
         path: delete/
+
+  - slug: tallytalk
+    name: TallyTalk
+    platform: Android
+    tagline: Voice expense tracker
+    summary: Record a purchase or a note in your own words. Review entries, follow cash flow and plan your monthly budget.
+    badges: [No sign-up, On-device recording, No ads]
+    store_status: Internal testing
+    theme_color: "#10271F"
+    icon: /assets/img/legal/tallytalk-icon.png
+    art: /assets/img/legal/tallytalk-wallet.webp
+    docs:
+      - slug: overview
+        label: Overview
+        path: ""
+      - slug: privacy
+        label: Privacy policy
+        path: privacy/
+      - slug: support
+        label: Support
+        path: support/
+      - slug: delete
+        label: Delete data
+        path: delete/

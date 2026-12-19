@@ -65,7 +65,7 @@
   src: url("fonts/source-serif-semibold.woff") format("woff");
 }
 
-// Colour. A cool paper (never cream), near-black ink with a blue cast,
+// Colour. The default paper is cool with near-black ink,
 // and each app's own accent: ReCall's aurora blue from its icon, and
 // MathDeck's tab blue with the sage LCD of its calculator display.
 
@@ -122,6 +122,32 @@
   --label-note: #4A5547;
 }
 
+// Match the walnut wallet, warm paper and green ink of the Android dashboard.
+.app-tallytalk {
+  --accent: #29604B;
+  --accent-strong: #184835;
+  --accent-soft: #E7EFE8;
+  --focus: #2D7259;
+  --hero-bg: #10271F;
+  --hero-ink: #FFFBF1;
+  --hero-ink-2: #DFE6D9;
+  --hero-glow-1: #D59D62;
+  --hero-glow-2: #9ADBB7;
+  --label-paper: #FFFCF4;
+  --label-ink: #1B4436;
+  --label-note: #4C5D51;
+}
+
+body.app-tallytalk {
+  --paper: #F7F4EC;
+  --surface: #FFFEFA;
+  --ink: #1E2A24;
+  --ink-2: #455349;
+  --ink-3: #59665F;
+  --line: #DDDED4;
+  --line-strong: #C1CBBD;
+}
+
 @media (prefers-color-scheme: dark) {
   :root {
     --paper: #0C1015;
@@ -142,5 +168,27 @@
     --accent-strong: #C0CAFF;
     --accent-soft: #1D2236;
     --focus: #A3B2FF;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .app-tallytalk {
+    --accent: #97DCB8;
+    --accent-strong: #B5ECCE;
+    --accent-soft: #223D31;
+    --focus: #97DCB8;
+    --label-paper: #172F26;
+    --label-ink: #E4F5EA;
+    --label-note: #BCD4C7;
+  }
+
+  body.app-tallytalk {
+    --paper: #0E1C17;
+    --surface: #14271F;
+    --ink: #F2F7F2;
+    --ink-2: #C2D4C7;
+    --ink-3: #A0B8A9;
+    --line: #2B4036;
+    --line-strong: #4B6458;
   }
 }

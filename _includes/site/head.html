@@ -11,6 +11,6 @@
 <link rel="preload" href="{{ '/assets/fonts/source-serif-regular.woff' | relative_url }}" as="font" type="font/woff" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
 {%- if include.icon %}
-<link rel="icon" href="{{ include.icon | relative_url }}" type="image/svg+xml">
+<link rel="icon" href="{{ include.icon | relative_url }}" type="{% if include.icon contains '.png' %}image/png{% else %}image/svg+xml{% endif %}">
 {%- endif %}
 <script>document.documentElement.className = 'js';</script>

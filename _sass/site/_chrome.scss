@@ -532,7 +532,7 @@ body.site {
 .foot-grid {
   display: grid;
   gap: 40px;
-  grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1.5fr) repeat(4, minmax(0, 1fr));
 }
 
 .foot-name {
@@ -648,7 +648,7 @@ body.site {
   }
 
   .foot-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .foot-brand {
@@ -801,5 +801,29 @@ body.site {
   .site .app-switch a[aria-current] {
     outline: 2px solid CanvasText;
     outline-offset: -2px;
+  }
+}
+
+img.app-icon {
+  border-radius: 25%;
+  object-fit: contain;
+}
+
+.app-tallytalk .hero-art img {
+  object-position: 82% center;
+}
+
+// Keep every TallyTalk document reachable at phone widths, including the deletion guide.
+@media (max-width: 540px) {
+  .app-tallytalk .doc-tabs ul {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .app-tallytalk .doc-tabs a {
+    justify-content: center;
+    padding: 0 6px;
+    text-align: center;
+    white-space: normal;
   }
 }

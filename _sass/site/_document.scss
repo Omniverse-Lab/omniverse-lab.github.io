@@ -981,3 +981,24 @@
     background: Highlight;
   }
 }
+
+@media screen {
+  .app-tallytalk .facts {
+    background: linear-gradient(120deg, rgba(199, 136, 68, 0.09), transparent 54%), var(--label-paper);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius-m);
+    box-shadow: 0 8px 32px rgba(24, 43, 33, 0.05);
+  }
+
+  .app-tallytalk .facts-title {
+    border-bottom: 2px solid var(--label-ink);
+  }
+
+  .app-tallytalk .facts-list {
+    border-bottom: 1px solid var(--line-strong);
+  }
+
+  .app-tallytalk .fact {
+    border-color: var(--line-strong);
+  }
+}

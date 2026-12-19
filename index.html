@@ -2,24 +2,25 @@
 layout: site
 title: OmniVerse Labs
 permalink: /
-heading: Apps that keep your data on your phone.
-lede: OmniVerse Labs makes focused Android apps with no ads and no tracking. Every one comes with a plain-language privacy policy, terms of use and support page.
+heading: Android apps that work without an account.
+lede: Calculate with MathDeck, make calls with ReCall, or track spending by voice with TallyTalk. Our apps have no ads or tracking.
 hero: home
 actions:
   - label: See the apps
     url: /apps/
     style: primary
-  - label: What each app sends us
+  - label: Compare app privacy
     url: "#privacy"
     style: ghost
 ---
 {%- assign apps = site.data.apps.list -%}
 
 <section class="band" id="privacy" aria-labelledby="privacy-title">
-  <div class="shell band-split">
+  <div class="shell band-split privacy-comparison">
     <div class="band-head">
-      <h2 class="band-title" id="privacy-title">What each app sends us</h2>
-      <p>This comparison covers MathDeck and ReCall 1.1.2. If your version of ReCall offers online caller lookups, see the <a href="{{ '/apps/recall/privacy-caller-names/' | relative_url }}">Caller names privacy policy</a>.</p>
+      <h2 class="band-title" id="privacy-title">Compare app privacy</h2>
+      <p>See what MathDeck, ReCall 1.1.2 and TallyTalk keep on your phone and when they go online. If your version of ReCall offers online caller lookups, see the <a href="{{ '/apps/recall/privacy-caller-names/' | relative_url }}">Caller names privacy policy</a>.</p>
+      <p class="compare-hint">Scroll across the table to compare all three apps.</p>
     </div>
 
     <div class="compare" role="region" aria-labelledby="compare-caption" tabindex="0">
@@ -39,19 +40,23 @@ actions:
             <th scope="row">Account</th>
             <td><strong>None</strong><span>No sign-up and no profile.</span></td>
             <td><strong>None</strong><span>No sign-up in version 1.1.2.</span></td>
+            <td><strong>None</strong><span>Your local profile is optional.</span></td>
           </tr>
           <tr>
             <th scope="row">Data sent to OmniVerse Labs</th>
             <td><strong>None</strong><span>Your history and tasks never reach us.</span></td>
             <td><strong>None</strong><span>ReCall keeps your contacts and call history on your phone.</span></td>
+            <td><strong>None</strong><span>We do not receive your expenses, notes or recordings.</span></td>
           </tr>
           <tr>
             <th scope="row">Internet access</th>
             <td><strong>Currency rates only</strong><span>A request for exchange rates, with nothing about you in it.</span></td>
             <td><strong>None</strong><span>ReCall 1.1.2 has no internet access.</span></td>
+            <td><strong>Optional</strong><span>You can download extra models. If you choose online dictation in an editor, Android’s speech provider may receive audio.</span></td>
           </tr>
           <tr>
             <th scope="row">Ads, analytics, crash reports</th>
+            <td><strong>None</strong></td>
             <td><strong>None</strong></td>
             <td><strong>None</strong></td>
           </tr>
@@ -59,11 +64,13 @@ actions:
             <th scope="row">Where your data is kept</th>
             <td><strong>On your phone</strong><span>And in your own Android backup, if it is on.</span></td>
             <td><strong>On your phone</strong><span>ReCall calculates call summaries and stores notes locally.</span></td>
+            <td><strong>On your phone</strong><span>Android backups may include entries and settings. Recordings stay local.</span></td>
           </tr>
           <tr>
             <th scope="row">Deleting your data</th>
             <td><strong>Any time</strong><span>In the app, or by uninstalling it.</span></td>
             <td><strong>Any time</strong><span>In Settings → Data &amp; privacy, or by uninstalling ReCall.</span></td>
+            <td><strong>Any time</strong><span>Delete entries in the app or <a href="{{ '/apps/tallytalk/delete/' | relative_url }}">clear TallyTalk storage</a> in Android settings.</span></td>
           </tr>
         </tbody>
         <tfoot>
@@ -83,7 +90,7 @@ actions:
   <div class="shell">
     <div class="band-head">
       <h2 class="band-title" id="apps-title">Our apps</h2>
-      <p>Two Android apps so far, each with its own overview, privacy policy, terms of use and support page.</p>
+      <p>Choose an app to read its privacy policy, learn how it works or get help.</p>
     </div>
     <ul class="app-grid">
       {%- for app in apps %}
@@ -107,11 +114,11 @@ actions:
       </li>
       <li>
         <h3>Plain-language policies</h3>
-        <p>Every app has a privacy policy, terms of use and support page at the same addresses, written for people, with a one-screen summary at the top and a dated history of every change.</p>
+        <p>Each privacy policy starts with a short summary. The full policy explains what the app stores, who can access it and how to delete it.</p>
       </li>
       <li>
         <h3>Focused tools</h3>
-        <p>Practical apps with one clear job, such as calculating or calling, that are useful the moment you open them.</p>
+        <p>Check a calculation, return a call or record a purchase without signing up.</p>
       </li>
     </ul>
   </div>

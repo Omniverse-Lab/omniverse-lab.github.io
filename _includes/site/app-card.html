@@ -9,7 +9,11 @@
 {%- assign art = "/assets/img/legal/" | append: app.slug | append: "-hero-" | relative_url -%}
 <article class="app-card app-{{ app.slug }}" aria-labelledby="{{ include.id }}-title">
   <div class="app-card-media" aria-hidden="true">
-    <img src="{{ art }}960.webp" srcset="{{ art }}960.webp 960w, {{ art }}1600.webp 1600w" sizes="(min-width: 1024px) 50vw, 100vw" width="2336" height="1744" alt="" loading="lazy" decoding="async">
+    {%- if app.art %}
+    <img class="app-art" src="{{ app.art | relative_url }}" width="1200" height="514" alt="" loading="lazy" decoding="async">
+    {%- else %}
+    <img src="{{ art }}960.webp" srcset="{{ art }}960.webp 960w, {{ art }}1600.webp 1600w" sizes="(min-width: 760px) 33vw, 100vw" width="2336" height="1744" alt="" loading="lazy" decoding="async">
+    {%- endif %}
   </div>
   <div class="app-card-body">
     <p class="app-card-meta">{% include site/app-icon.html slug=app.slug id=include.id %}<span>{{ app.tagline }} for {{ app.platform }}</span></p>
